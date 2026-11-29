@@ -1,7 +1,7 @@
 window.__XINGCHEN_COMPETITOR_DATA__ = {
-  "updatedAt": "2026-11-29 06:40:24",
-  "snapshotDate": "2026-11-28",
-  "note": "自动刷新已运行：2026-11-29 06:40:24（北京时间），本次按“平台自己的官方更新记录”口径总结 2026-11-28 的竞品动态。官方更新记录 0 条，新闻/公众号线索 1 条，官方模型更新 23 条。",
+  "updatedAt": "2026-11-30 06:59:15",
+  "snapshotDate": "2026-11-29",
+  "note": "自动刷新已运行：2026-11-30 06:59:15（北京时间），本次按“平台自己的官方更新记录”口径总结 2026-11-29 的竞品动态。官方更新记录 0 条，新闻/公众号线索 0 条，官方模型更新 23 条。",
   "sources": {
     "baiduModel": {
       "note": "百度千帆模型更新记录 的自动监测来源，用于追踪竞品功能、模型、宣传和新闻动态。",
@@ -1621,6 +1621,16 @@ window.__XINGCHEN_COMPETITOR_DATA__ = {
   "strategies": [],
   "monitorRuns": [
     {
+      "targetDate": "2026-11-29",
+      "runDateTime": "2026-11-30 06:59:15",
+      "sourcesChecked": 27,
+      "exactMatches": 0,
+      "publishedCandidates": 0,
+      "candidates": 16,
+      "modelUpdates": 23,
+      "errors": 0
+    },
+    {
       "targetDate": "2026-11-28",
       "runDateTime": "2026-11-29 06:40:24",
       "sourcesChecked": 27,
@@ -1809,16 +1819,6 @@ window.__XINGCHEN_COMPETITOR_DATA__ = {
       "candidates": 21,
       "modelUpdates": 23,
       "errors": 4
-    },
-    {
-      "targetDate": "2026-11-09",
-      "runDateTime": "2026-11-10 08:32:33",
-      "sourcesChecked": 27,
-      "exactMatches": 0,
-      "publishedCandidates": 2,
-      "candidates": 24,
-      "modelUpdates": 23,
-      "errors": 1
     }
   ],
   "modelUpdates": [
