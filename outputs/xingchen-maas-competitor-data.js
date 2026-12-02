@@ -1,7 +1,7 @@
 window.__XINGCHEN_COMPETITOR_DATA__ = {
-  "updatedAt": "2026-12-01 15:30:34",
-  "snapshotDate": "2026-11-30",
-  "note": "自动刷新已运行：2026-12-01 15:30:34（北京时间），本次按“平台自己的官方更新记录”口径总结 2026-11-30 的竞品动态。官方更新记录 0 条，新闻/公众号线索 0 条，官方模型更新 23 条。",
+  "updatedAt": "2026-12-02 22:18:30",
+  "snapshotDate": "2026-12-02",
+  "note": "自动刷新已运行：2026-12-02 22:18:30（北京时间），本次按“平台自己的官方更新记录”口径总结 2026-12-01 的竞品动态。官方更新记录 0 条，新闻/公众号线索 0 条，官方模型更新 23 条。",
   "sources": {
     "baiduModel": {
       "note": "百度千帆模型更新记录 的自动监测来源，用于追踪竞品功能、模型、宣传和新闻动态。",
@@ -1621,6 +1621,16 @@ window.__XINGCHEN_COMPETITOR_DATA__ = {
   "strategies": [],
   "monitorRuns": [
     {
+      "targetDate": "2026-12-01",
+      "runDateTime": "2026-12-02 22:18:30",
+      "sourcesChecked": 27,
+      "exactMatches": 0,
+      "publishedCandidates": 0,
+      "candidates": 16,
+      "modelUpdates": 23,
+      "errors": 0
+    },
+    {
       "targetDate": "2026-11-30",
       "runDateTime": "2026-12-01 15:30:34",
       "sourcesChecked": 27,
@@ -1809,34 +1819,24 @@ window.__XINGCHEN_COMPETITOR_DATA__ = {
       "candidates": 21,
       "modelUpdates": 23,
       "errors": 3
-    },
-    {
-      "targetDate": "2026-11-11",
-      "runDateTime": "2026-11-12 07:17:54",
-      "sourcesChecked": 27,
-      "exactMatches": 0,
-      "publishedCandidates": 1,
-      "candidates": 22,
-      "modelUpdates": 23,
-      "errors": 3
     }
   ],
   "modelUpdates": [
     {
-      "id": "model-update-volc-ark-model-updates-2026-11-30-753bea0a",
+      "id": "model-update-volc-ark-model-updates-2026-12-02-4a29bed6",
       "competitor": "volc",
-      "date": "2026-11-30",
-      "title": "火山方舟：doubao-seed-evolving、doubao-seedance-2-5-flash-261115、Doubao、doubao-seedream-5-5-261028、豆包 下线",
-      "summary": "doubao-seed-evolving、doubao-seedance-2-5-flash-261115、Doubao、doubao-seedream-5-5-261028 出现下线动作；复制全文 本文介绍了火山方舟大模型服务平台的新模型发布记录与特性，欢迎体验。 产品功能更新公告请见： 产品更新公告 历史模型发布公告 ： 模型发布公告 2025 模型发布公告 2024 202611 # 提供方 模型 ID 模型类型 版本说明 其它说明 字...",
+      "date": "2026-12-02",
+      "title": "火山方舟：glm-5-4-261123、GLM、doubao-seed-audio-1-5-261128、doubao-seed-evolving、doubao-seedance-2-5-flash-261115 下线",
+      "summary": "glm-5-4-261123、GLM、doubao-seed-audio-1-5-261128、doubao-seed-evolving 出现下线动作；复制全文 本文介绍了火山方舟大模型服务平台的新模型发布记录与特性，欢迎体验。 产品功能更新公告请见： 产品更新公告 历史模型发布公告 ： 模型发布公告 2025 模型发布公告 2024 202612 # 提供方 模型 ID 模型类型 版本说明 其它说明 智...",
       "models": [
+        "glm-5-4-261123",
+        "GLM",
+        "doubao-seed-audio-1-5-261128",
         "doubao-seed-evolving",
         "doubao-seedance-2-5-flash-261115",
         "Doubao",
         "doubao-seedream-5-5-261028",
-        "豆包",
-        "kimi-k3-1-pro-261024",
-        "Kimi",
-        "deepseek-v4-1-flash-261017"
+        "豆包"
       ],
       "updateType": "下线",
       "categories": [
@@ -1844,7 +1844,7 @@ window.__XINGCHEN_COMPETITOR_DATA__ = {
       ],
       "priority": "high",
       "source": "volcArkModelUpdates",
-      "evidence": "命中“doubao-seed-evolving”：复制全文 本文介绍了火山方舟大模型服务平台的新模型发布记录与特性，欢迎体验。 产品功能更新公告请见： 产品更新公告 历史模型发布公告 ： 模型发布公告 2025 模型发布公告 2024 202611 # 提供方 模型 ID 模型类型 版本说明 其它说明 字节跳动 doubao-seed-evolving 深度思考模型 更新 Seed-Evolving 版本更…",
+      "evidence": "命中“glm-5-4-261123”：复制全文 本文介绍了火山方舟大模型服务平台的新模型发布记录与特性，欢迎体验。 产品功能更新公告请见： 产品更新公告 历史模型发布公告 ： 模型发布公告 2025 模型发布公告 2024 202612 # 提供方 模型 ID 模型类型 版本说明 其它说明 智谱 glm-5-4-261123 深度思考模型 新发布 智谱 AI 推出的 GLM 系列旗舰大语言模型，…",
       "autoModelUpdate": true
     },
     {
