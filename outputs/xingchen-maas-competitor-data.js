@@ -1,7 +1,7 @@
 window.__XINGCHEN_COMPETITOR_DATA__ = {
-  "updatedAt": "2026-12-02 22:18:30",
-  "snapshotDate": "2026-12-02",
-  "note": "自动刷新已运行：2026-12-02 22:18:30（北京时间），本次按“平台自己的官方更新记录”口径总结 2026-12-01 的竞品动态。官方更新记录 0 条，新闻/公众号线索 0 条，官方模型更新 23 条。",
+  "updatedAt": "2026-12-04 02:37:27",
+  "snapshotDate": "2026-12-03",
+  "note": "自动刷新已运行：2026-12-04 02:37:27（北京时间），本次按“平台自己的官方更新记录”口径总结 2026-12-03 的竞品动态。官方更新记录 2 条，新闻/公众号线索 0 条，官方模型更新 24 条。",
   "sources": {
     "baiduModel": {
       "note": "百度千帆模型更新记录 的自动监测来源，用于追踪竞品功能、模型、宣传和新闻动态。",
@@ -450,17 +450,53 @@ window.__XINGCHEN_COMPETITOR_DATA__ = {
     },
     {
       "id": "baidu",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-03",
       "thesis": "动作最密集：新模型、模型退役、智能体、工具广场、AI 搜索和开发者套餐一起推进。",
       "watchNext": "自动监测发现新线索，建议人工复核原文后更新功能对比、宣传动作和星辰 MaaS 对应建议。"
     },
     {
       "id": "volc",
-      "lastSeen": "2026-11-19",
+      "lastSeen": "2026-12-03",
       "watchNext": "自动监测发现新线索，建议人工复核原文后更新功能对比、宣传动作和星辰 MaaS 对应建议。"
     }
   ],
   "events": [
+    {
+      "id": "record-volc-ark-platform-updates-2026-12-03-47a3a349",
+      "competitor": "volc",
+      "date": "2026-12-03",
+      "title": "火山方舟：平台更新记录信号",
+      "summary": "更新重点来自火山方舟官方平台更新记录，用于观察平台能力、工具、智能体、批量任务、评测、用量和管理能力变化。",
+      "categories": [
+        "agent",
+        "tools",
+        "platform",
+        "business"
+      ],
+      "priority": "high",
+      "source": "volcArkPlatformUpdates",
+      "signal": "平台自己的官方更新记录在原文中明确出现 2026-12-03，可作为当天更新记录；火山方舟平台记录更适合判断其 MaaS 产品化方向；星辰 MaaS 可重点对比工具链闭环、用量治理和企业管理能力。",
+      "evidence": "命中“工具”：…AI 助手：本页的 Markdown 版本位于 资源 产品公告 产品更新公告 产品更新公告 更新时间 : 2026-12-03 复制全文 本文介绍了方舟平台的新版本产品功能特性，欢迎体验。 模型更新信息请见： 模型发布公告 历史产品更新公告： 产品更新公告 2025 产品更新公告 2024 202611 # 功能模块 功能说明 API 新增 ListMod…",
+      "autoRecord": true,
+      "recordType": "official_update_record"
+    },
+    {
+      "id": "record-baidu-qianfan-model-2026-12-03-3821828a",
+      "competitor": "baidu",
+      "date": "2026-12-03",
+      "title": "百度千帆：模型上新、升级和退役节奏信号",
+      "summary": "更新重点集中在模型生命周期管理：模型上新、版本升级、旧模型下线/退役，以及 GLM、Kimi、MiniMax、DeepSeek、Qwen 等第三方模型可用性。",
+      "categories": [
+        "model",
+        "governance"
+      ],
+      "priority": "high",
+      "source": "baiduModel",
+      "signal": "平台自己的官方更新记录在原文中明确出现 2026-12-03，可作为当天更新记录；百度千帆在强化“模型可选 + 版本治理”的平台心智；星辰 MaaS 可关注模型上下线提醒、替代模型建议和兼容迁移说明。",
+      "evidence": "命中“千帆”：…5年7月 2025年6月 2025年5月 2025年4月 2025年3月 2025年2月 2025年1月 2024年12月 2024年11月 2024年10月 2024年9月 2024年8月 2024年7月 2024年6月 2024年5月 2024年4月 2024年3月 2024年2月 2024年1月 2023年及以前发布的模型 模型更新记录 更新时间 ：…",
+      "autoRecord": true,
+      "recordType": "official_update_record"
+    },
     {
       "id": "record-volc-ark-platform-updates-2026-11-19-588ef4be",
       "competitor": "volc",
@@ -1621,6 +1657,16 @@ window.__XINGCHEN_COMPETITOR_DATA__ = {
   "strategies": [],
   "monitorRuns": [
     {
+      "targetDate": "2026-12-03",
+      "runDateTime": "2026-12-04 02:37:27",
+      "sourcesChecked": 27,
+      "exactMatches": 2,
+      "publishedCandidates": 0,
+      "candidates": 13,
+      "modelUpdates": 24,
+      "errors": 0
+    },
+    {
       "targetDate": "2026-12-01",
       "runDateTime": "2026-12-02 22:18:30",
       "sourcesChecked": 27,
@@ -1809,23 +1855,13 @@ window.__XINGCHEN_COMPETITOR_DATA__ = {
       "candidates": 23,
       "modelUpdates": 23,
       "errors": 2
-    },
-    {
-      "targetDate": "2026-11-12",
-      "runDateTime": "2026-11-13 06:35:09",
-      "sourcesChecked": 27,
-      "exactMatches": 2,
-      "publishedCandidates": 3,
-      "candidates": 21,
-      "modelUpdates": 23,
-      "errors": 3
     }
   ],
   "modelUpdates": [
     {
-      "id": "model-update-volc-ark-model-updates-2026-12-02-4a29bed6",
+      "id": "model-update-volc-ark-model-updates-2026-12-03-b78930a4",
       "competitor": "volc",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "title": "火山方舟：glm-5-4-261123、GLM、doubao-seed-audio-1-5-261128、doubao-seed-evolving、doubao-seedance-2-5-flash-261115 下线",
       "summary": "glm-5-4-261123、GLM、doubao-seed-audio-1-5-261128、doubao-seed-evolving 出现下线动作；复制全文 本文介绍了火山方舟大模型服务平台的新模型发布记录与特性，欢迎体验。 产品功能更新公告请见： 产品更新公告 历史模型发布公告 ： 模型发布公告 2025 模型发布公告 2024 202612 # 提供方 模型 ID 模型类型 版本说明 其它说明 智...",
       "models": [
@@ -1845,6 +1881,24 @@ window.__XINGCHEN_COMPETITOR_DATA__ = {
       "priority": "high",
       "source": "volcArkModelUpdates",
       "evidence": "命中“glm-5-4-261123”：复制全文 本文介绍了火山方舟大模型服务平台的新模型发布记录与特性，欢迎体验。 产品功能更新公告请见： 产品更新公告 历史模型发布公告 ： 模型发布公告 2025 模型发布公告 2024 202612 # 提供方 模型 ID 模型类型 版本说明 其它说明 智谱 glm-5-4-261123 深度思考模型 新发布 智谱 AI 推出的 GLM 系列旗舰大语言模型，…",
+      "autoModelUpdate": true
+    },
+    {
+      "id": "model-update-baidu-qianfan-model-2026-12-02-188f8a3d",
+      "competitor": "baidu",
+      "date": "2026-12-02",
+      "title": "百度千帆：GLM-5.4 上新",
+      "summary": "GLM-5.4 出现上新动作；北京智谱华章科技有限公司 GLM-5.4 GLM-5.4 推理服务API V2版本-文本生成 上新 GLM-5.4 是一款在深度推理与泛编程方向重点强化的旗舰模型。它首次引入共享权重循环计算的 Loop Transformer 架构，并补齐了视频、图像、文...",
+      "models": [
+        "GLM-5.4"
+      ],
+      "updateType": "上新",
+      "categories": [
+        "model"
+      ],
+      "priority": "high",
+      "source": "baiduModel",
+      "evidence": "命中“GLM-5.4”：北京智谱华章科技有限公司 GLM-5.4 GLM-5.4 推理服务API V2版本-文本生成 上新 GLM-5.4 是一款在深度推理与泛编程方向重点强化的旗舰模型。它首次引入共享权重循环计算的 Loop Transformer 架构，并补齐了 、图像、文件等多模态输入能力，将代码能力从传统软件开发进一步拓展至前端视觉复刻、3D 建模、工程设计与互动应用构建等…",
       "autoModelUpdate": true
     },
     {
