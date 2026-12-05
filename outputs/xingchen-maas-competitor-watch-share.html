@@ -1913,9 +1913,9 @@
     const STORAGE_KEY = "xingchen-maas-competitor-watch-v1";
     const EXTERNAL_DATA_FILE = "";
     const EMBEDDED_DATA = {
-  "updatedAt": "2026-12-05 07:38:47",
-  "snapshotDate": "2026-12-04",
-  "note": "自动刷新已运行：2026-12-05 07:38:47（北京时间），本次按“平台自己的官方更新记录”口径总结 2026-12-04 的竞品动态。官方更新记录 0 条，新闻/公众号线索 0 条，官方模型更新 24 条。",
+  "updatedAt": "2026-12-06 06:55:10",
+  "snapshotDate": "2026-12-05",
+  "note": "自动刷新已运行：2026-12-06 06:55:10（北京时间），本次按“平台自己的官方更新记录”口径总结 2026-12-05 的竞品动态。官方更新记录 1 条，新闻/公众号线索 0 条，官方模型更新 24 条。",
   "sources": {
     "baiduModel": {
       "note": "百度千帆模型更新记录 的自动监测来源，用于追踪竞品功能、模型、宣传和新闻动态。",
@@ -2370,11 +2370,30 @@
     },
     {
       "id": "volc",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-05",
       "watchNext": "自动监测发现新线索，建议人工复核原文后更新功能对比、宣传动作和星辰 MaaS 对应建议。"
     }
   ],
   "events": [
+    {
+      "id": "record-volc-ark-platform-updates-2026-12-05-43f4e0d8",
+      "competitor": "volc",
+      "date": "2026-12-05",
+      "title": "火山方舟：平台更新记录信号",
+      "summary": "更新重点来自火山方舟官方平台更新记录，用于观察平台能力、工具、智能体、批量任务、评测、用量和管理能力变化。",
+      "categories": [
+        "agent",
+        "tools",
+        "platform",
+        "business"
+      ],
+      "priority": "high",
+      "source": "volcArkPlatformUpdates",
+      "signal": "平台自己的官方更新记录在原文中明确出现 2026-12-05，可作为当天更新记录；火山方舟平台记录更适合判断其 MaaS 产品化方向；星辰 MaaS 可重点对比工具链闭环、用量治理和企业管理能力。",
+      "evidence": "命中“工具”：…AI 助手：本页的 Markdown 版本位于 资源 产品公告 产品更新公告 产品更新公告 更新时间 : 2026-12-05 复制全文 本文介绍了方舟平台的新版本产品功能特性，欢迎体验。 模型更新信息请见： 模型发布公告 历史产品更新公告： 产品更新公告 2025 产品更新公告 2024 202611 # 功能模块 功能说明 API 新增 ListMod…",
+      "autoRecord": true,
+      "recordType": "official_update_record"
+    },
     {
       "id": "record-volc-ark-platform-updates-2026-12-03-47a3a349",
       "competitor": "volc",
@@ -3571,6 +3590,16 @@
   "strategies": [],
   "monitorRuns": [
     {
+      "targetDate": "2026-12-05",
+      "runDateTime": "2026-12-06 06:55:10",
+      "sourcesChecked": 27,
+      "exactMatches": 1,
+      "publishedCandidates": 0,
+      "candidates": 15,
+      "modelUpdates": 24,
+      "errors": 0
+    },
+    {
       "targetDate": "2026-12-04",
       "runDateTime": "2026-12-05 07:38:47",
       "sourcesChecked": 27,
@@ -3759,34 +3788,24 @@
       "candidates": 22,
       "modelUpdates": 23,
       "errors": 3
-    },
-    {
-      "targetDate": "2026-11-14",
-      "runDateTime": "2026-11-15 05:06:50",
-      "sourcesChecked": 27,
-      "exactMatches": 0,
-      "publishedCandidates": 2,
-      "candidates": 24,
-      "modelUpdates": 23,
-      "errors": 2
     }
   ],
   "modelUpdates": [
     {
-      "id": "model-update-volc-ark-model-updates-2026-12-03-b78930a4",
+      "id": "model-update-volc-ark-model-updates-2026-12-05-cd21165b",
       "competitor": "volc",
-      "date": "2026-12-03",
-      "title": "火山方舟：glm-5-4-261123、GLM、doubao-seed-audio-1-5-261128、doubao-seed-evolving、doubao-seedance-2-5-flash-261115 下线",
-      "summary": "glm-5-4-261123、GLM、doubao-seed-audio-1-5-261128、doubao-seed-evolving 出现下线动作；复制全文 本文介绍了火山方舟大模型服务平台的新模型发布记录与特性，欢迎体验。 产品功能更新公告请见： 产品更新公告 历史模型发布公告 ： 模型发布公告 2025 模型发布公告 2024 202612 # 提供方 模型 ID 模型类型 版本说明 其它说明 智...",
+      "date": "2026-12-05",
+      "title": "火山方舟：glm-5-4-261123、GLM、doubao-seed-audio-1-5-261128、Doubao-Seed-Audio-1.5、doubao-seed-evolving 下线",
+      "summary": "glm-5-4-261123、GLM、doubao-seed-audio-1-5-261128、Doubao-Seed-Audio-1.5 出现下线动作；复制全文 本文介绍了火山方舟大模型服务平台的新模型发布记录与特性，欢迎体验。 产品功能更新公告请见： 产品更新公告 历史模型发布公告 ： 模型发布公告 2025 模型发布公告 2024 202612 # 提供方 模型 ID 模型类型 版本说明 其它说明 智...",
       "models": [
         "glm-5-4-261123",
         "GLM",
         "doubao-seed-audio-1-5-261128",
+        "Doubao-Seed-Audio-1.5",
         "doubao-seed-evolving",
         "doubao-seedance-2-5-flash-261115",
-        "Doubao",
-        "doubao-seedream-5-5-261028",
-        "豆包"
+        "Doubao-Seedance-2.5",
+        "doubao-seedream-5-5-261028"
       ],
       "updateType": "下线",
       "categories": [
