@@ -1,7 +1,7 @@
 window.__XINGCHEN_COMPETITOR_DATA__ = {
-  "updatedAt": "2026-12-16 15:52:08",
+  "updatedAt": "2026-12-17 07:19:40",
   "snapshotDate": "2026-12-16",
-  "note": "自动刷新已运行：2026-12-16 15:52:08（北京时间），本次按“平台自己的官方更新记录”口径总结 2026-12-15 的竞品动态。官方更新记录 2 条，新闻/公众号线索 0 条，官方模型更新 24 条。",
+  "note": "自动刷新已运行：2026-12-17 07:19:40（北京时间），本次按“平台自己的官方更新记录”口径总结 2026-12-16 的竞品动态。官方更新记录 1 条，新闻/公众号线索 0 条，官方模型更新 24 条。",
   "sources": {
     "baiduModel": {
       "note": "百度千帆模型更新记录 的自动监测来源，用于追踪竞品功能、模型、宣传和新闻动态。",
@@ -456,11 +456,30 @@ window.__XINGCHEN_COMPETITOR_DATA__ = {
     },
     {
       "id": "volc",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-16",
       "watchNext": "自动监测发现新线索，建议人工复核原文后更新功能对比、宣传动作和星辰 MaaS 对应建议。"
     }
   ],
   "events": [
+    {
+      "id": "record-volc-ark-platform-updates-2026-12-16-ff4da044",
+      "competitor": "volc",
+      "date": "2026-12-16",
+      "title": "火山方舟：平台更新记录信号",
+      "summary": "更新重点来自火山方舟官方平台更新记录，用于观察平台能力、工具、智能体、批量任务、评测、用量和管理能力变化。",
+      "categories": [
+        "agent",
+        "tools",
+        "platform",
+        "business"
+      ],
+      "priority": "high",
+      "source": "volcArkPlatformUpdates",
+      "signal": "平台自己的官方更新记录在原文中明确出现 2026-12-16，可作为当天更新记录；火山方舟平台记录更适合判断其 MaaS 产品化方向；星辰 MaaS 可重点对比工具链闭环、用量治理和企业管理能力。",
+      "evidence": "命中“工具”：…AI 助手：本页的 Markdown 版本位于 资源 产品公告 产品更新公告 产品更新公告 更新时间 : 2026-12-16 复制全文 本文介绍了方舟平台的新版本产品功能特性，欢迎体验。 模型更新信息请见： 模型发布公告 历史产品更新公告： 产品更新公告 2025 产品更新公告 2024 202611 # 功能模块 功能说明 API 新增 ListMod…",
+      "autoRecord": true,
+      "recordType": "official_update_record"
+    },
     {
       "id": "record-volc-ark-platform-updates-2026-12-15-4e7946ef",
       "competitor": "volc",
@@ -1784,6 +1803,16 @@ window.__XINGCHEN_COMPETITOR_DATA__ = {
   "strategies": [],
   "monitorRuns": [
     {
+      "targetDate": "2026-12-16",
+      "runDateTime": "2026-12-17 07:19:40",
+      "sourcesChecked": 27,
+      "exactMatches": 1,
+      "publishedCandidates": 0,
+      "candidates": 14,
+      "modelUpdates": 24,
+      "errors": 0
+    },
+    {
       "targetDate": "2026-12-15",
       "runDateTime": "2026-12-16 15:52:08",
       "sourcesChecked": 27,
@@ -1972,16 +2001,6 @@ window.__XINGCHEN_COMPETITOR_DATA__ = {
       "candidates": 17,
       "modelUpdates": 23,
       "errors": 0
-    },
-    {
-      "targetDate": "2026-11-25",
-      "runDateTime": "2026-11-26 08:50:11",
-      "sourcesChecked": 27,
-      "exactMatches": 0,
-      "publishedCandidates": 0,
-      "candidates": 17,
-      "modelUpdates": 23,
-      "errors": 0
     }
   ],
   "modelUpdates": [
@@ -1999,7 +2018,7 @@ window.__XINGCHEN_COMPETITOR_DATA__ = {
         "deepseek-v4-1-flash-261214",
         "DeepSeek",
         "DeepSeek-V4.1-Flash",
-        "glm-5-4-261123"
+        "deepseek-v4-1-flash-economy-261214"
       ],
       "updateType": "下线",
       "categories": [
