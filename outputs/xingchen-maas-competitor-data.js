@@ -1,7 +1,7 @@
 window.__XINGCHEN_COMPETITOR_DATA__ = {
-  "updatedAt": "2026-12-17 07:19:40",
-  "snapshotDate": "2026-12-16",
-  "note": "自动刷新已运行：2026-12-17 07:19:40（北京时间），本次按“平台自己的官方更新记录”口径总结 2026-12-16 的竞品动态。官方更新记录 1 条，新闻/公众号线索 0 条，官方模型更新 24 条。",
+  "updatedAt": "2026-12-18 04:57:36",
+  "snapshotDate": "2026-12-17",
+  "note": "自动刷新已运行：2026-12-18 04:57:36（北京时间），本次按“平台自己的官方更新记录”口径总结 2026-12-17 的竞品动态。官方更新记录 1 条，新闻/公众号线索 1 条，官方模型更新 24 条。",
   "sources": {
     "baiduModel": {
       "note": "百度千帆模型更新记录 的自动监测来源，用于追踪竞品功能、模型、宣传和新闻动态。",
@@ -456,11 +456,30 @@ window.__XINGCHEN_COMPETITOR_DATA__ = {
     },
     {
       "id": "volc",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-17",
       "watchNext": "自动监测发现新线索，建议人工复核原文后更新功能对比、宣传动作和星辰 MaaS 对应建议。"
     }
   ],
   "events": [
+    {
+      "id": "record-volc-ark-platform-updates-2026-12-17-c65f6301",
+      "competitor": "volc",
+      "date": "2026-12-17",
+      "title": "火山方舟：平台更新记录信号",
+      "summary": "更新重点来自火山方舟官方平台更新记录，用于观察平台能力、工具、智能体、批量任务、评测、用量和管理能力变化。",
+      "categories": [
+        "agent",
+        "tools",
+        "platform",
+        "business"
+      ],
+      "priority": "high",
+      "source": "volcArkPlatformUpdates",
+      "signal": "平台自己的官方更新记录在原文中明确出现 2026-12-17，可作为当天更新记录；火山方舟平台记录更适合判断其 MaaS 产品化方向；星辰 MaaS 可重点对比工具链闭环、用量治理和企业管理能力。",
+      "evidence": "命中“工具”：…AI 助手：本页的 Markdown 版本位于 资源 产品公告 产品更新公告 产品更新公告 更新时间 : 2026-12-17 复制全文 本文介绍了方舟平台的新版本产品功能特性，欢迎体验。 模型更新信息请见： 模型发布公告 历史产品更新公告： 产品更新公告 2025 产品更新公告 2024 202611 # 功能模块 功能说明 API 新增 ListMod…",
+      "autoRecord": true,
+      "recordType": "official_update_record"
+    },
     {
       "id": "record-volc-ark-platform-updates-2026-12-16-ff4da044",
       "competitor": "volc",
@@ -983,6 +1002,33 @@ window.__XINGCHEN_COMPETITOR_DATA__ = {
     }
   ],
   "news": [
+    {
+      "id": "candidate-media-maas-news-baidu-2026-12-15",
+      "competitor": "baidu",
+      "date": "2026-12-15",
+      "publishedDate": "2026-12-15",
+      "publishedDateLabel": "2026-12-15",
+      "dateSource": "relative_publish_date",
+      "collectedDate": "2026-12-17",
+      "collectedAt": "2026-12-18 04:57:36",
+      "kind": "媒体/新闻线索",
+      "title": "百度千帆：模型供给强化智能体/工作流",
+      "summary": "媒体信息提到：这类更新对教育机构招生与品牌信任的直接影响,不只... , dispTime : 前天14:46 , sourceIcon : , rtse...。这条信息主要指向模型供给、智能体/工作流、工具/MCP。",
+      "takeaway": "简单说，百度千帆在把模型能力变成可落地的应用流程；星辰 MaaS 需要补足模板、工具接入、权限和运行日志。",
+      "insight": "简单说，百度千帆在把模型能力变成可落地的应用流程；星辰 MaaS 需要补足模板、工具接入、权限和运行日志。",
+      "evidence": "命中“百度千帆”：…苗在G20上告了三状没人理 27 C罗打破尘封近90年头球纪录 28 国务院食安办挂牌督办哈尔滨猪肉事件 热 29 法拉利董事长与母争家产牵假画疑云 30 浙江要下雪了 辅助模式 百度千帆模型更新 记录持续纳入新模型与工具能力,中文知识问答、工具调用和智能体规划成为企业应用的重要观察项。这类更新对教育机构招生与品牌信任的直接影响,不只… , dispTim…",
+      "categories": [
+        "model",
+        "business"
+      ],
+      "priority": "low",
+      "source": "mediaBaiduQianfanSearch",
+      "sourceName": "新闻检索：百度千帆",
+      "sourceType": "media",
+      "keyword": "百度千帆",
+      "relevanceScore": 7,
+      "autoCandidate": true
+    },
     {
       "id": "candidate-media-maas-news-volc-2026-11-25",
       "competitor": "volc",
@@ -1803,6 +1849,16 @@ window.__XINGCHEN_COMPETITOR_DATA__ = {
   "strategies": [],
   "monitorRuns": [
     {
+      "targetDate": "2026-12-17",
+      "runDateTime": "2026-12-18 04:57:36",
+      "sourcesChecked": 27,
+      "exactMatches": 1,
+      "publishedCandidates": 1,
+      "candidates": 15,
+      "modelUpdates": 24,
+      "errors": 0
+    },
+    {
       "targetDate": "2026-12-16",
       "runDateTime": "2026-12-17 07:19:40",
       "sourcesChecked": 27,
@@ -1985,16 +2041,6 @@ window.__XINGCHEN_COMPETITOR_DATA__ = {
     {
       "targetDate": "2026-11-27",
       "runDateTime": "2026-11-28 08:21:45",
-      "sourcesChecked": 27,
-      "exactMatches": 0,
-      "publishedCandidates": 1,
-      "candidates": 17,
-      "modelUpdates": 23,
-      "errors": 0
-    },
-    {
-      "targetDate": "2026-11-26",
-      "runDateTime": "2026-11-27 08:56:26",
       "sourcesChecked": 27,
       "exactMatches": 0,
       "publishedCandidates": 1,
