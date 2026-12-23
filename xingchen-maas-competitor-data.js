@@ -1,7 +1,7 @@
 window.__XINGCHEN_COMPETITOR_DATA__ = {
-  "updatedAt": "2026-12-23 05:48:49",
-  "snapshotDate": "2026-12-22",
-  "note": "自动刷新已运行：2026-12-23 05:48:49（北京时间），本次按“平台自己的官方更新记录”口径总结 2026-12-22 的竞品动态。官方更新记录 0 条，新闻/公众号线索 0 条，官方模型更新 24 条。",
+  "updatedAt": "2026-12-24 05:49:46",
+  "snapshotDate": "2026-12-23",
+  "note": "自动刷新已运行：2026-12-24 05:49:46（北京时间），本次按“平台自己的官方更新记录”口径总结 2026-12-23 的竞品动态。官方更新记录 0 条，新闻/公众号线索 1 条，官方模型更新 24 条。",
   "sources": {
     "baiduModel": {
       "note": "百度千帆模型更新记录 的自动监测来源，用于追踪竞品功能、模型、宣传和新闻动态。",
@@ -1818,8 +1818,8 @@ window.__XINGCHEN_COMPETITOR_DATA__ = {
       "publishedDate": "2025-09-06",
       "publishedDateLabel": "2025-09-06",
       "dateSource": "published_date",
-      "collectedDate": "2026-11-12",
-      "collectedAt": "2026-11-13 06:35:09",
+      "collectedDate": "2026-12-23",
+      "collectedAt": "2026-12-24 05:49:46",
       "kind": "媒体/新闻线索",
       "title": "阿里百炼：Qwen3上线/发布",
       "summary": "媒体信息提到：...mmary : 智东西9月6日报道，昨夜，阿里上线Qwen3系列最强 模型 Qwen3-Max的Preview版本，这也是阿里迄今为止...。这条信息主要指向模型供给、图像视频语音。",
@@ -1886,6 +1886,16 @@ window.__XINGCHEN_COMPETITOR_DATA__ = {
   ],
   "strategies": [],
   "monitorRuns": [
+    {
+      "targetDate": "2026-12-23",
+      "runDateTime": "2026-12-24 05:49:46",
+      "sourcesChecked": 27,
+      "exactMatches": 0,
+      "publishedCandidates": 1,
+      "candidates": 17,
+      "modelUpdates": 24,
+      "errors": 0
+    },
     {
       "targetDate": "2026-12-22",
       "runDateTime": "2026-12-23 05:48:49",
@@ -2075,16 +2085,6 @@ window.__XINGCHEN_COMPETITOR_DATA__ = {
       "candidates": 16,
       "modelUpdates": 24,
       "errors": 1
-    },
-    {
-      "targetDate": "2026-12-03",
-      "runDateTime": "2026-12-04 02:37:27",
-      "sourcesChecked": 27,
-      "exactMatches": 2,
-      "publishedCandidates": 0,
-      "candidates": 13,
-      "modelUpdates": 24,
-      "errors": 0
     }
   ],
   "modelUpdates": [
