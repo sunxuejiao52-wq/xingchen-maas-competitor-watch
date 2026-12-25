@@ -1,7 +1,7 @@
 window.__XINGCHEN_COMPETITOR_DATA__ = {
-  "updatedAt": "2026-12-25 05:50:19",
-  "snapshotDate": "2026-12-24",
-  "note": "自动刷新已运行：2026-12-25 05:50:19（北京时间），本次按“平台自己的官方更新记录”口径总结 2026-12-24 的竞品动态。官方更新记录 1 条，新闻/公众号线索 0 条，官方模型更新 24 条。",
+  "updatedAt": "2026-12-26 05:49:47",
+  "snapshotDate": "2026-12-25",
+  "note": "自动刷新已运行：2026-12-26 05:49:47（北京时间），本次按“平台自己的官方更新记录”口径总结 2026-12-25 的竞品动态。官方更新记录 0 条，新闻/公众号线索 2 条，官方模型更新 24 条。",
   "sources": {
     "baiduModel": {
       "note": "百度千帆模型更新记录 的自动监测来源，用于追踪竞品功能、模型、宣传和新闻动态。",
@@ -1060,6 +1060,33 @@ window.__XINGCHEN_COMPETITOR_DATA__ = {
   ],
   "news": [
     {
+      "id": "candidate-media-maas-news-baidu-2026-12-23",
+      "competitor": "baidu",
+      "date": "2026-12-23",
+      "publishedDate": "2026-12-23",
+      "publishedDateLabel": "2026-12-23",
+      "dateSource": "published_date",
+      "collectedDate": "2026-12-25",
+      "collectedAt": "2026-12-26 05:49:47",
+      "kind": "媒体/新闻线索",
+      "title": "百度千帆：模型供给强化智能体/工作流",
+      "summary": "媒体信息提到：...港屯门海面发现一具遗体 30 苏翊鸣：努力永远不会欺骗人 辅助模式 澎湃新闻 3天前 12月23日,在百度智能云超级智能体大会上,百度...。这条信息主要指向模型供给、智能体/工作流、图像视频语音。",
+      "takeaway": "简单说，百度千帆在把模型能力变成可落地的应用流程；星辰 MaaS 需要补足模板、工具接入、权限和运行日志。",
+      "insight": "简单说，百度千帆在把模型能力变成可落地的应用流程；星辰 MaaS 需要补足模板、工具接入、权限和运行日志。",
+      "evidence": "命中“百度千帆”：…港屯门海面发现一具遗体 30 苏翊鸣：努力永远不会欺骗人 辅助模式 澎湃新闻 3天前 12月23日,在百度智能云超级智能体大会上,百度智能云披露面向智能体的AI云基础设施最新进展,百度千帆平台外部客户模型调用量增速达30倍,百度智能云沙箱服务总量增长130倍。当日,百度搭子… 澎湃新闻 百度 Unlimited SVG 模型 上线 千帆 ,图像高效转矢量图…",
+      "categories": [
+        "model",
+        "business"
+      ],
+      "priority": "low",
+      "source": "mediaBaiduQianfanSearch",
+      "sourceName": "新闻检索：百度千帆",
+      "sourceType": "media",
+      "keyword": "百度千帆",
+      "relevanceScore": 9,
+      "autoCandidate": true
+    },
+    {
       "id": "candidate-media-maas-news-baidu-2026-12-15",
       "competitor": "baidu",
       "date": "2026-12-15",
@@ -1837,8 +1864,8 @@ window.__XINGCHEN_COMPETITOR_DATA__ = {
       "publishedDate": "2025-09-06",
       "publishedDateLabel": "2025-09-06",
       "dateSource": "published_date",
-      "collectedDate": "2026-12-23",
-      "collectedAt": "2026-12-24 05:49:46",
+      "collectedDate": "2026-12-25",
+      "collectedAt": "2026-12-26 05:49:47",
       "kind": "媒体/新闻线索",
       "title": "阿里百炼：Qwen3上线/发布",
       "summary": "媒体信息提到：...mmary : 智东西9月6日报道，昨夜，阿里上线Qwen3系列最强 模型 Qwen3-Max的Preview版本，这也是阿里迄今为止...。这条信息主要指向模型供给、图像视频语音。",
@@ -1905,6 +1932,16 @@ window.__XINGCHEN_COMPETITOR_DATA__ = {
   ],
   "strategies": [],
   "monitorRuns": [
+    {
+      "targetDate": "2026-12-25",
+      "runDateTime": "2026-12-26 05:49:47",
+      "sourcesChecked": 27,
+      "exactMatches": 0,
+      "publishedCandidates": 2,
+      "candidates": 17,
+      "modelUpdates": 24,
+      "errors": 0
+    },
     {
       "targetDate": "2026-12-24",
       "runDateTime": "2026-12-25 05:50:19",
@@ -2092,16 +2129,6 @@ window.__XINGCHEN_COMPETITOR_DATA__ = {
       "exactMatches": 0,
       "publishedCandidates": 0,
       "candidates": 17,
-      "modelUpdates": 24,
-      "errors": 0
-    },
-    {
-      "targetDate": "2026-12-05",
-      "runDateTime": "2026-12-06 06:55:10",
-      "sourcesChecked": 27,
-      "exactMatches": 1,
-      "publishedCandidates": 0,
-      "candidates": 15,
       "modelUpdates": 24,
       "errors": 0
     }
